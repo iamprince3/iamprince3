@@ -1,142 +1,391 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340">
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1200"
+     height="360"
+     viewBox="0 0 1200 360">
 
   <defs>
-    <linearGradient id="background" x2="1" y2="1">
-      <stop stop-color="#101010"/>
-      <stop offset="1" stop-color="#30251F"/>
+
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0D1117"/>
+      <stop offset="55%" stop-color="#151A1F"/>
+      <stop offset="100%" stop-color="#211A16"/>
     </linearGradient>
 
-    <linearGradient id="metal">
-      <stop stop-color="#966340"/>
-      <stop offset=".5" stop-color="#F5DFCA"/>
-      <stop offset="1" stop-color="#C18961"/>
-      <animateTransform attributeName="gradientTransform"
-        type="translate" values="-1 0;1 0;-1 0"
-        dur="7s" repeatCount="indefinite"/>
+    <linearGradient id="copper" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#9A6542"/>
+      <stop offset="45%" stop-color="#F1C89D"/>
+      <stop offset="100%" stop-color="#B47A50"/>
     </linearGradient>
 
-    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
-      <path d="M28 0H0V28" fill="none" stroke="#C18961" opacity=".1"/>
+    <linearGradient id="road" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#283038"/>
+      <stop offset="50%" stop-color="#37424A"/>
+      <stop offset="100%" stop-color="#283038"/>
+    </linearGradient>
+
+    <linearGradient id="energy" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#5EE6A8"/>
+      <stop offset="100%" stop-color="#C7FFE4"/>
+    </linearGradient>
+
+    <pattern id="grid"
+             width="34"
+             height="34"
+             patternUnits="userSpaceOnUse">
+      <path d="M34 0H0V34"
+            fill="none"
+            stroke="#D6B18D"
+            stroke-opacity=".055"/>
     </pattern>
 
     <filter id="glow">
-      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feGaussianBlur stdDeviation="4" result="blur"/>
       <feMerge>
         <feMergeNode in="blur"/>
         <feMergeNode in="SourceGraphic"/>
       </feMerge>
     </filter>
+
+    <filter id="softGlow">
+      <feGaussianBlur stdDeviation="10"/>
+    </filter>
+
   </defs>
 
-  <rect width="1200" height="340" rx="18" fill="url(#background)"/>
-  <rect width="1200" height="340" fill="url(#grid)"/>
+  <!-- BACKGROUND -->
 
-  <g fill="none" stroke="#B77C52" opacity=".35">
-    <path d="M0 25H180L215 60H360"/>
-    <path d="M0 310H180L220 270H360"/>
-    <path d="M1200 20H1040L1000 60H850"/>
-    <path d="M1200 320H1050L1000 270H850"/>
+  <rect width="1200"
+        height="360"
+        rx="20"
+        fill="url(#bg)"/>
+
+  <rect width="1200"
+        height="360"
+        rx="20"
+        fill="url(#grid)"/>
+
+  <!-- CIRCUIT TRACES -->
+
+  <g fill="none"
+     stroke="#8A6045"
+     stroke-width="1.4"
+     opacity=".45">
+
+    <path d="M0 46H155L190 81H330"/>
+    <path d="M0 82H100L145 127H265"/>
+    <path d="M0 318H165L205 278H340"/>
+
+    <path d="M1200 38H1080L1040 78H915"/>
+    <path d="M1200 322H1080L1040 282H900"/>
+
   </g>
 
-  <g fill="#F5DFCA" filter="url(#glow)">
-    <circle r="4">
-      <animateMotion path="M0 25H180L215 60H360"
-        dur="4s" repeatCount="indefinite"/>
+  <!-- MOVING ELECTRONS -->
+
+  <g fill="#62F0AF"
+     filter="url(#glow)">
+
+    <circle r="3.5">
+      <animateMotion
+        dur="3.8s"
+        repeatCount="indefinite"
+        path="M0 46H155L190 81H330"/>
     </circle>
-    <circle r="4">
-      <animateMotion path="M1200 320H1050L1000 270H850"
-        dur="5s" repeatCount="indefinite"/>
+
+    <circle r="3">
+      <animateMotion
+        dur="5.2s"
+        repeatCount="indefinite"
+        path="M1200 322H1080L1040 282H900"/>
     </circle>
+
   </g>
 
-  <g transform="translate(990 167)">
-    <circle r="113" fill="none" stroke="#513B2D"/>
-    <circle r="97" fill="none" stroke="#8D6549"/>
-    <circle r="80" fill="none" stroke="#513B2D"/>
-    <circle r="60" fill="none" stroke="#8D6549"/>
-
-    <g>
-      <path d="M0 -110A110 110 0 0 1 110 0L0 0Z"
-        fill="#C18961" opacity=".15"/>
-      <path d="M0 0V-110" stroke="#EAC5A5"
-        stroke-width="2" filter="url(#glow)"/>
-
-      <animateTransform attributeName="transform"
-        type="rotate" from="0" to="360"
-        dur="5s" repeatCount="indefinite"/>
-    </g>
-
-    <circle r="126" fill="none"
-      stroke="#C18961" stroke-width="2"
-      stroke-dasharray="60 25">
-      <animateTransform attributeName="transform"
-        type="rotate" from="360" to="0"
-        dur="18s" repeatCount="indefinite"/>
-    </circle>
-
-    <path d="M-45 0H-20L-7 -32L8 32L20 0H45"
-      fill="none" stroke="#F5DFCA" stroke-width="3"
-      filter="url(#glow)"/>
-
-    <circle r="5" cx="45" cy="-60" fill="#EAC5A5">
-      <animate attributeName="opacity" values=".1;1;.1"
-        dur="3s" repeatCount="indefinite"/>
-    </circle>
-  </g>
+  <!-- HERO TEXT -->
 
   <g font-family="Arial, Helvetica, sans-serif">
 
-    <text x="65" y="60" font-size="14"
-      letter-spacing="5" fill="#C18961">
-      ENGINEERING / ENERGY / INTELLIGENCE
+    <text x="62"
+          y="62"
+          font-size="13"
+          letter-spacing="4"
+          fill="#62F0AF">
+
+      ELECTRICAL ENGINEERING / ENERGY / INTELLIGENCE
+
     </text>
 
-    <text x="60" y="142" font-size="76"
-      font-weight="bold" fill="url(#metal)">
+    <text x="58"
+          y="145"
+          font-size="72"
+          font-weight="700"
+          fill="url(#copper)">
+
       PRINCE KUMAR
+
     </text>
 
-    <text x="65" y="182" font-size="25"
-      letter-spacing="2" fill="#F0E8E0">
+    <text x="62"
+          y="187"
+          font-size="23"
+          letter-spacing="2"
+          fill="#E6E2DD">
+
       ELECTRICAL ENGINEERING
+
     </text>
 
-    <g font-size="19" fill="#D7AA82">
-      <text x="65" y="225" opacity="1">
-        Electric Vehicles &amp; Battery Intelligence
-        <animate attributeName="opacity"
-          values="1;1;0;0;0;0;1"
-          dur="12s" repeatCount="indefinite"/>
-      </text>
+    <!-- ROTATING FOCUS TEXT -->
 
-      <text x="65" y="225" opacity="0">
-        Renewable Energy &amp; Power Systems
-        <animate attributeName="opacity"
-          values="0;0;1;1;0;0;0"
-          dur="12s" repeatCount="indefinite"/>
-      </text>
+    <text x="62"
+          y="230"
+          font-size="18"
+          fill="#D6B18D"
+          opacity="1">
 
-      <text x="65" y="225" opacity="0">
-        Artificial Intelligence &amp; Automation
-        <animate attributeName="opacity"
-          values="0;0;0;0;1;1;0"
-          dur="12s" repeatCount="indefinite"/>
-      </text>
-    </g>
+      EV • BATTERY SYSTEMS • POWER ELECTRONICS
 
-    <text x="65" y="305" font-size="13"
-      letter-spacing="4" fill="#BBA99A">
-      DESIGN / SIMULATE / VALIDATE / INNOVATE
+      <animate
+        attributeName="opacity"
+        values="1;1;0;0;0;0;1"
+        dur="12s"
+        repeatCount="indefinite"/>
+
+    </text>
+
+    <text x="62"
+          y="230"
+          font-size="18"
+          fill="#D6B18D"
+          opacity="0">
+
+      RENEWABLE ENERGY • POWER SYSTEMS • AUTOMATION
+
+      <animate
+        attributeName="opacity"
+        values="0;0;1;1;0;0;0"
+        dur="12s"
+        repeatCount="indefinite"/>
+
+    </text>
+
+    <text x="62"
+          y="230"
+          font-size="18"
+          fill="#D6B18D"
+          opacity="0">
+
+      MATLAB • EMBEDDED SYSTEMS • ENGINEERING ANALYTICS
+
+      <animate
+        attributeName="opacity"
+        values="0;0;0;0;1;1;0"
+        dur="12s"
+        repeatCount="indefinite"/>
+
+    </text>
+
+    <text x="62"
+          y="316"
+          font-size="12"
+          letter-spacing="4"
+          fill="#8D989F">
+
+      DESIGN • SIMULATE • VALIDATE • BUILD
+
     </text>
 
   </g>
 
-  <path d="M65 255H780" stroke="#594032" stroke-width="2"/>
+  <!-- ENERGY SCANNER -->
 
-  <rect x="65" y="254" width="100" height="3"
-    fill="#EAC5A5" filter="url(#glow)">
-    <animate attributeName="x" values="65;680;65"
-      dur="5s" repeatCount="indefinite"/>
+  <line x1="62"
+        y1="264"
+        x2="730"
+        y2="264"
+        stroke="#3A302A"
+        stroke-width="2"/>
+
+  <rect x="62"
+        y="262"
+        width="110"
+        height="4"
+        rx="2"
+        fill="#62F0AF"
+        filter="url(#glow)">
+
+    <animate attributeName="x"
+             values="62;620;62"
+             dur="5s"
+             repeatCount="indefinite"/>
+
   </rect>
+
+  <!-- FUTURISTIC EV -->
+
+  <g transform="translate(850 112)">
+
+    <animateTransform
+      attributeName="transform"
+      additive="sum"
+      type="translate"
+      values="0 0;0 -5;0 0"
+      dur="3s"
+      repeatCount="indefinite"/>
+
+    <!-- HOVER GLOW -->
+
+    <ellipse cx="142"
+             cy="151"
+             rx="145"
+             ry="18"
+             fill="#62F0AF"
+             opacity=".12"
+             filter="url(#softGlow)"/>
+
+    <!-- BODY -->
+
+    <path d="
+      M18 112
+      Q33 78 82 68
+      L116 40
+      Q135 24 174 25
+      L218 27
+      Q241 28 257 49
+      L280 76
+      Q311 81 323 104
+      L329 117
+      Q330 129 316 130
+      H34
+      Q13 129 18 112Z"
+      fill="#1F272D"
+      stroke="#D5AA82"
+      stroke-width="2"/>
+
+    <!-- WINDOWS -->
+
+    <path d="
+      M113 68
+      L137 42
+      Q145 35 160 35
+      H199
+      L226 68Z"
+      fill="#142026"
+      stroke="#5EE6A8"
+      stroke-opacity=".65"/>
+
+    <!-- COPPER STRIP -->
+
+    <path d="M56 96H290"
+          stroke="#C58B5D"
+          stroke-width="3"/>
+
+    <!-- HEADLIGHT -->
+
+    <rect x="300"
+          y="94"
+          width="20"
+          height="7"
+          rx="3"
+          fill="#62F0AF"
+          filter="url(#glow)">
+
+      <animate
+        attributeName="opacity"
+        values=".5;1;.5"
+        dur="1.8s"
+        repeatCount="indefinite"/>
+
+    </rect>
+
+    <!-- WHEELS -->
+
+    <g>
+
+      <circle cx="88"
+              cy="130"
+              r="29"
+              fill="#0C0F12"
+              stroke="#D5AA82"
+              stroke-width="3"/>
+
+      <circle cx="88"
+              cy="130"
+              r="12"
+              fill="#25333B"
+              stroke="#62F0AF"/>
+
+      <circle cx="260"
+              cy="130"
+              r="29"
+              fill="#0C0F12"
+              stroke="#D5AA82"
+              stroke-width="3"/>
+
+      <circle cx="260"
+              cy="130"
+              r="12"
+              fill="#25333B"
+              stroke="#62F0AF"/>
+
+    </g>
+
+    <!-- ENERGY TRAIL -->
+
+    <g stroke="#62F0AF"
+       stroke-linecap="round"
+       filter="url(#glow)">
+
+      <line x1="-12" y1="99" x2="-80" y2="99">
+        <animate
+          attributeName="x2"
+          values="-45;-120;-45"
+          dur="1.5s"
+          repeatCount="indefinite"/>
+      </line>
+
+      <line x1="-2" y1="112" x2="-55" y2="112">
+        <animate
+          attributeName="x2"
+          values="-30;-100;-30"
+          dur="1.9s"
+          repeatCount="indefinite"/>
+      </line>
+
+    </g>
+
+  </g>
+
+  <!-- SYSTEM STATUS -->
+
+  <g font-family="monospace"
+     font-size="11">
+
+    <text x="932"
+          y="322"
+          fill="#8D989F">
+      EV SYSTEM
+    </text>
+
+    <circle cx="1012"
+            cy="318"
+            r="4"
+            fill="#62F0AF">
+
+      <animate
+        attributeName="opacity"
+        values="1;.25;1"
+        dur="1.5s"
+        repeatCount="indefinite"/>
+
+    </circle>
+
+    <text x="1025"
+          y="322"
+          fill="#62F0AF">
+      ONLINE
+    </text>
+
+  </g>
 
 </svg>
