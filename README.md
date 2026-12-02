@@ -489,3 +489,15 @@ Power Systems · Embedded Technology · Intelligent Engineering
 <b>DESIGN · SIMULATE · VALIDATE · INNOVATE</b>
 
 </div>
+<div align="center">
+
+<h3>3D Contribution Landscape</h3>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)"
+    srcset="./profile-3d-contrib/profile-night-view.svg"/>
+  <img src="./profile-3d-contrib/profile-green.svg"
+    width="100%" alt="3D contribution landscape"/>
+</picture>
+
+</div>
