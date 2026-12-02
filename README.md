@@ -1,842 +1,333 @@
 
-<!--
-=======================================================
- PRINCE KUMAR | TITANIUM ENGINEERING PORTFOLIO
- Theme: Titanium, Copper, Champagne
- GitHub: iamprince3
-=======================================================
--->
+<!-- PRINCE KUMAR | ENGINEERING OS -->
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:141414,30:373330,65:996644,100:D7AA82&height=250&section=header&text=PRINCE%20KUMAR&fontSize=55&fontColor=F5E6D3&animation=fadeIn&fontAlignY=35&desc=ENGINEERING%20%E2%80%A2%20ENERGY%20%E2%80%A2%20INTELLIGENCE&descAlignY=56&descSize=16" width="100%"/>
-
-<img src="https://raw.githubusercontent.com/iamprince3/iamprince3/main/file_00000000a0e48211ac564539a537d07e.png" width="165" alt="Professional portrait"/>
+<img src="./assets/banner.svg" width="100%" alt="Engineering OS animated banner"/>
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=2800&pause=1000&color=D7AA82&center=true&vCenter=true&width=800&height=65&lines=Electrical+Engineering+Student;EV+Battery+Modelling+%26+BMS;Renewable+Energy+%26+Power+Systems;Embedded+Systems+%26+Automation;AI+Powered+Engineering+Solutions;Engineering+Today.+Innovating+Tomorrow." alt="Typing animation"/>
+<img src="./file_00000000a0e48211ac564539a537d07e.png" width="145" alt="Prince Kumar"/>
+
+<h2>Electrical Engineering • Energy • Intelligence</h2>
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=3000&pause=1000&color=B77C52&center=true&vCenter=true&width=750&lines=Electric+Vehicles+%26+Battery+Systems;Renewable+Energy+%26+Power+Electronics;Embedded+Systems+%26+Automation;AI+%26+Engineering+Analytics" alt="Engineering interests"/>
 
 <br/>
 
-[![GitHub](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/iamprince3)
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/prince-kumar782)
-![Location](https://img.shields.io/badge/INDIA-NASHIK-B77C52?style=for-the-badge)
-![Education](https://img.shields.io/badge/B.TECH-ELECTRICAL-45403B?style=for-the-badge)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/prince-kumar782)
+[![GitHub](https://img.shields.io/badge/GITHUB-Projects-242424?style=for-the-badge&logo=github)](https://github.com/iamprince3?tab=repositories)
 
-<br/>
-
-![Profile Views](https://komarev.com/ghpvc/?username=iamprince3&label=PROFILE+VIEWS&color=B77C52&style=flat-square)
-![GitHub Followers](https://img.shields.io/github/followers/iamprince3?label=Followers&style=flat-square&color=B77C52)
-
-### DESIGN · SIMULATE · VALIDATE · INNOVATE
+![Education](https://img.shields.io/badge/B.TECH-ELECTRICAL%20ENGINEERING-B77C52?style=flat-square)
+![University](https://img.shields.io/badge/SANDIP-UNIVERSITY-45403B?style=flat-square)
 
 </div>
 
 ---
 
-## ◈ 01 — ENGINEERING IDENTITY
+## ⚡ Engineering Identity
 
-I am a third-year Electrical Engineering undergraduate at **Sandip University, Nashik**, with interdisciplinary interests in electrical energy systems, electric vehicles, battery intelligence, automation, artificial intelligence and business analytics.
+Third-year Electrical Engineering undergraduate at **Sandip University, Nashik**, focused on electric vehicles, battery intelligence, renewable energy, power systems and intelligent engineering solutions.
 
-My approach combines engineering fundamentals, mathematical modelling, software development and practical problem-solving to develop meaningful technological solutions.
+Combining electrical engineering, mathematical modelling, embedded systems, artificial intelligence and business analytics to solve practical engineering problems.
 
-```yaml
-profile:
-  education: B.Tech Electrical Engineering
-  university: Sandip University
-  academic_year: Third Year
-  expected_graduation: 2028
-  location: Maharashtra, India
+**Academic journey:** 2024–2028
 
-engineering_interests:
-  - Electric Vehicles
-  - Battery Management Systems
-  - Renewable Energy
-  - Power Electronics
-  - Power Systems
-  - Industrial Automation
-  - Intelligent Energy Systems
+![SGPA](https://img.shields.io/badge/SEMESTER%20III-8.95-B77C52?style=for-the-badge)
+![SGPA](https://img.shields.io/badge/SEMESTER%20IV-9.13-B77C52?style=for-the-badge)
 
-technology_interests:
-  - Artificial Intelligence
-  - Embedded Systems
-  - Engineering Simulation
-  - Computer Vision
-  - Business Intelligence
-  - Software Development
+## ◈ Engineering Domains
 
-professional_objective:
-  Build practical, measurable and reliable engineering solutions.
-```
+### 🔋 Electric Vehicles & Battery Intelligence
 
-<div align="center">
-
-![Semester 3](https://img.shields.io/badge/SEMESTER%203-SGPA%208.95-B77C52?style=for-the-badge)
-![Semester 4](https://img.shields.io/badge/SEMESTER%204-SGPA%209.13-655448?style=for-the-badge)
-
-</div>
-
----
-
-## ◈ 02 — ENGINEERING DOMAINS
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 🔋 Electric Vehicles & Battery Systems
-
-- Battery modelling
-- Battery Management Systems
-- SOC and SOH concepts
-- Coulomb counting
-- Battery cell balancing
-- EV charging systems
-- Electric vehicle integration
-
-</td>
-<td width="50%" valign="top">
+Battery modelling · BMS · SOC estimation · Coulomb counting · SOH concepts · Cell balancing · EV charging.
 
 ### ⚡ Power & Renewable Energy
 
-- Power systems
-- Power electronics
-- Electrical machines
-- Renewable integration
-- Inverter control
-- Electrical generation
-- Grid stability
-
-</td>
-</tr>
-<tr>
-<td valign="top">
+Power systems · Power electronics · Electrical machines · Renewable integration · Inverter control · Grid stability.
 
 ### 🤖 Embedded Systems & Automation
 
-- Arduino and ESP platforms
-- Sensor interfacing
-- Embedded programming
-- Internet of Things
-- Robotics concepts
-- Control systems
-- Industrial automation fundamentals
+Microcontrollers · Sensors · IoT · Robotics · Control systems · Industrial automation fundamentals.
 
-</td>
-<td valign="top">
+### 🧠 AI & Business Intelligence
 
-### 🧠 Artificial Intelligence & Analytics
-
-- AI-assisted engineering
-- Computer vision
-- Machine learning exploration
-- Data visualization
-- Business intelligence
-- Engineering analytics
-- Process automation
-
-</td>
-</tr>
-</table>
+Computer vision · AI assistants · Engineering analytics · Data visualization · Business analytics · Process automation.
 
 ---
 
-## ◈ 03 — TECHNOLOGY ARSENAL
+## ◈ Technology Stack
 
-<div align="center">
+### Engineering & Simulation
 
-### ENGINEERING & SIMULATION
+<p>
+<img src="https://skillicons.dev/icons?i=matlab&theme=dark" alt="MATLAB"/>
+</p>
 
-<img src="https://skillicons.dev/icons?i=matlab&theme=dark" height="60"/>
+![Simulink](https://img.shields.io/badge/Simulink-EA6B20?style=for-the-badge)
+![Simscape](https://img.shields.io/badge/Simscape-B77C52?style=for-the-badge)
+![Stateflow](https://img.shields.io/badge/Stateflow-45403B?style=for-the-badge)
 
-<br/>
+### Programming & Software Development
 
-![MATLAB](https://img.shields.io/badge/MATLAB-EA6B20?style=for-the-badge)
-![Simulink](https://img.shields.io/badge/SIMULINK-C45D27?style=for-the-badge)
-![Simscape](https://img.shields.io/badge/SIMSCAPE-B77C52?style=for-the-badge)
-![Stateflow](https://img.shields.io/badge/STATEFLOW-6E4934?style=for-the-badge)
-![Circuit Design](https://img.shields.io/badge/CIRCUIT%20DESIGN-45403B?style=for-the-badge)
+<p>
+<img src="https://skillicons.dev/icons?i=python,c,html,css,js,ts,react,nextjs,nodejs&theme=dark&perline=9" alt="Programming tools"/>
+</p>
 
-### PROGRAMMING & DEVELOPMENT
+<p>
+<img src="https://skillicons.dev/icons?i=fastapi,vite,tailwind,git,github,vscode,supabase,sqlite&theme=dark" alt="Development tools"/>
+</p>
 
-<img src="https://skillicons.dev/icons?i=python,c,html,css,js,ts,react,nextjs,nodejs&theme=dark"/>
+### Embedded Systems & IoT
 
-<br/><br/>
+<p>
+<img src="https://skillicons.dev/icons?i=arduino&theme=dark" alt="Arduino"/>
+</p>
 
-<img src="https://skillicons.dev/icons?i=fastapi,vite,tailwind,git,github,vscode&theme=dark"/>
+![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif)
+![ESP8266](https://img.shields.io/badge/ESP8266-242424?style=for-the-badge&logo=espressif)
+![IoT](https://img.shields.io/badge/IoT-B77C52?style=for-the-badge)
 
-### EMBEDDED SYSTEMS & IoT
+### Artificial Intelligence & Computer Vision
 
-<img src="https://skillicons.dev/icons?i=arduino,raspberrypi&theme=dark"/>
+<p>
+<img src="https://skillicons.dev/icons?i=python,opencv&theme=dark" alt="Computer vision tools"/>
+</p>
 
-<br/><br/>
+![MediaPipe](https://img.shields.io/badge/MediaPipe-00897B?style=for-the-badge)
+![Flowise](https://img.shields.io/badge/Flowise-45403B?style=for-the-badge)
+![Gemini](https://img.shields.io/badge/Gemini%20API-4285F4?style=for-the-badge)
 
-![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white)
-![ESP8266](https://img.shields.io/badge/ESP8266-343434?style=for-the-badge&logo=espressif&logoColor=white)
-![IoT](https://img.shields.io/badge/INTERNET%20OF%20THINGS-B77C52?style=for-the-badge)
-![Sensors](https://img.shields.io/badge/SENSORS%20%26%20ACTUATORS-655448?style=for-the-badge)
+### Business & Data Analytics
 
-### AI & COMPUTER VISION
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Excel](https://img.shields.io/badge/MS%20Excel-217346?style=for-the-badge)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge)
+![Tally](https://img.shields.io/badge/Tally%20Prime-B77C52?style=for-the-badge)
+![GST](https://img.shields.io/badge/GST%20Accounting-45403B?style=for-the-badge)
 
-<img src="https://skillicons.dev/icons?i=opencv,python&theme=dark"/>
-
-<br/><br/>
-
-![MediaPipe](https://img.shields.io/badge/MEDIAPIPE-0097A7?style=for-the-badge)
-![Gemini](https://img.shields.io/badge/GEMINI-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white)
-![Flowise](https://img.shields.io/badge/FLOWISE-45403B?style=for-the-badge)
-![AI Agents](https://img.shields.io/badge/AI%20AGENTS-B77C52?style=for-the-badge)
-
-### DATA ANALYTICS & BUSINESS TECHNOLOGY
-
-![Power BI](https://img.shields.io/badge/POWER%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![Excel](https://img.shields.io/badge/EXCEL-217346?style=for-the-badge)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Tally](https://img.shields.io/badge/TALLY%20PRIME-735B42?style=for-the-badge)
-![GST](https://img.shields.io/badge/GST%20ACCOUNTING-45403B?style=for-the-badge)
-![Analytics](https://img.shields.io/badge/BUSINESS%20ANALYTICS-B77C52?style=for-the-badge)
-
-### DEVELOPMENT INFRASTRUCTURE
-
-<img src="https://skillicons.dev/icons?i=windows,github,git,vscode,supabase,sqlite&theme=dark"/>
-
-</div>
-
-> Technologies represent a combination of project experience, academic exposure and ongoing learning, rather than uniform expert-level proficiency.
+Tools reflect academic exposure, project experience and ongoing learning.
 
 ---
 
-## ◈ 04 — FLAGSHIP ENGINEERING PROJECTS
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:242424,50:664C38,100:B77C52&height=65&text=ENGINEERING%20%26%20INNOVATION%20LAB&fontSize=23&fontColor=F5E6D3" width="100%"/>
-
-</div>
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 🔋 EV Battery SOC Estimation
-
-![Status](https://img.shields.io/badge/STATUS-SIMULATION-B77C52?style=flat-square)
-
-Battery State of Charge estimation and EV range prediction using the Coulomb-counting method.
-
-**Technical focus**
-
-- Mathematical battery modelling
-- Current integration
-- SOC estimation
-- EV range prediction
-- Simulation and validation
-
-`MATLAB` `Simulink` `BMS`
-
-</td>
-<td width="50%" valign="top">
+## ◈ Featured Engineering Projects
 
 ### ⚡ VoltNexX
 
-![Status](https://img.shields.io/badge/STATUS-DEVELOPMENT-D7AA82?style=flat-square)
+![Domain](https://img.shields.io/badge/DOMAIN-POWER%20ELECTRONICS-B77C52)
+![Stage](https://img.shields.io/badge/STAGE-DEVELOPMENT-45403B)
 
 Renewable inverter-control and grid-stability simulation platform.
 
-**Technical focus**
-
 - Grid disturbance simulation
-- Inverter controller comparison
+- Controller comparison
 - System response analysis
-- Automated engineering reports
+- Engineering test reports
 
-`Power Electronics` `Python` `Simulation`
+`Python` `Simulation` `Power Electronics`
 
-</td>
-</tr>
+### 🔋 EV Battery SOC Estimation
 
-<tr>
-<td valign="top">
+![Domain](https://img.shields.io/badge/DOMAIN-EV%20%26%20BMS-B77C52)
 
-### 🤖 VoltAI
+MATLAB/Simulink battery model exploring Coulomb-counting-based SOC estimation and EV range prediction.
 
-![Status](https://img.shields.io/badge/STATUS-AI%20PROJECT-B77C52?style=flat-square)
-
-AI-assisted battery-management knowledge and troubleshooting assistant.
-
-**Technical focus**
-
-- BMS knowledge workflows
-- Conversational AI
-- Technical information retrieval
-- Battery guidance
-
-`Flowise` `Google Gemini API`
-
-</td>
-<td valign="top">
-
-### 🔌 EV Integration with Power Systems
-
-![Status](https://img.shields.io/badge/STATUS-ACADEMIC-B77C52?style=flat-square)
-
-Engineering study of electric vehicle traction systems and electrical integration.
-
-**Technical focus**
-
-- Traction battery
-- DC/DC converters
-- Power electronics
-- Electrical energy flow
-
-`EV Systems` `MATLAB` `Power Electronics`
-
-</td>
-</tr>
-
-<tr>
-<td valign="top">
+`MATLAB` `Simulink` `Battery Modelling`
 
 ### ⛏️ FARIS
 
-![Status](https://img.shields.io/badge/STATUS-PROTOTYPE%20DEVELOPMENT-D7AA82?style=flat-square)
-
 **Fog-Aware Risk Intelligence System**
 
-Mine-vehicle safety intelligence designed for low-visibility operating environments.
+Mine-vehicle safety intelligence for fog and low-visibility environments.
 
-**Technical focus**
-
-- Predictive collision risk
+- Predictive collision-risk concepts
 - Blind-curve risk awareness
 - Fleet fog mapping
-- Sensor-fusion architecture
 - Control-room visualization
 
-`Sensor Fusion` `FastAPI` `Risk Analytics`
+`FastAPI` `Sensor Fusion` `Risk Analytics`
 
-</td>
-<td valign="top">
+### 🤖 VoltAI
+
+AI-assisted battery management knowledge and troubleshooting assistant developed using Flowise and Google Gemini API.
+
+`Flowise` `Gemini API` `BMS`
+
+### 🔌 EV Integration with Power Systems
+
+Engineering study of traction batteries, DC/DC converters, power electronics and electrical integration.
+
+`EV Systems` `Power Electronics`
 
 ### 📊 GridPilot-AI
 
-![Status](https://img.shields.io/badge/STATUS-ENGINEERING%20INITIATIVE-B77C52?style=flat-square)
-
 Energy analytics and EV-charging optimization initiative.
 
-**Technical focus**
-
-- Energy-data processing
-- KPI generation
-- Charging optimization
-- Energy consumption analysis
-
-`Python` `Energy Analytics` `Optimization`
-
-</td>
-</tr>
-
-<tr>
-<td valign="top">
+`Python` `Data Pipelines` `Optimization`
 
 ### 🧾 UrjaSutra
 
-![Status](https://img.shields.io/badge/STATUS-CONCEPT-655448?style=flat-square)
+Electricity-bill analysis concept using AI-assisted extraction and consumption insights.
 
-AI-assisted electricity-bill analysis initiative.
-
-**Technical focus**
-
-- Electricity-bill interpretation
-- OCR-assisted extraction
-- Consumption analytics
-- Energy-saving insights
-
-`AI` `OCR` `Energy Intelligence`
-
-</td>
-<td valign="top">
+`AI` `Energy Analytics` `OCR`
 
 ### 📡 Smart Energy Meter
 
-![Status](https://img.shields.io/badge/STATUS-ARCHITECTURE-655448?style=flat-square)
-
-ESP32-based smart energy monitoring architecture.
-
-**Technical focus**
-
-- Electrical parameter monitoring
-- IoT connectivity
-- Cloud visualization
-- Consumption dashboards
+ESP32-based architecture for electrical parameter monitoring, IoT connectivity and energy dashboards.
 
 `ESP32` `IoT` `Energy Monitoring`
 
-</td>
-</tr>
-</table>
+<details>
+<summary><b>Explore more engineering and software projects</b></summary>
 
----
+<br/>
 
-## ◈ 05 — SOFTWARE & INTELLIGENCE PROJECTS
+| Project | Focus |
+|:---|:---|
+| NEXORA SPACE | Interactive space engineering |
+| SOURYA Intelligence | Market information analytics |
+| AeroTouch | Computer vision gesture interaction |
+| Robotic Hand Gesture Control | Hand tracking and visualization |
+| Smart Parking System | Sensor-based parking automation |
+| Mini Radar System | Ultrasonic sensing |
+| Electrical Load Forecasting | Energy analytics |
+| PID DC Motor Control | Control engineering |
+| REA Intelligence | Software architecture analysis |
+| Nashik Weather Monitor | Weather data visualization |
+| Electricity Generation from Waste | Energy generation study |
+| EV Traction Inverter | Power electronics study |
+| EVA Architecture | Software architecture initiative |
+| CampusLoop | Software initiative |
+| GYMINTEL | Business software concept |
 
-<table>
-<tr>
-<td width="50%" valign="top">
+Projects include academic work, prototypes, experiments and development initiatives.
 
-### 🌌 NEXORA SPACE
-
-Interactive space-technology engineering and visualization platform.
-
-`React` `TypeScript` `Vite` `3D Visualization`
-
-</td>
-<td width="50%" valign="top">
-
-### 📈 SOURYA Intelligence
-
-Market-information analytics and structured intelligence software initiative.
-
-`Python` `Data Analytics` `AI`
-
-</td>
-</tr>
-<tr>
-<td valign="top">
-
-### ✋ AeroTouch
-
-Computer-vision-based gesture interaction system.
-
-`OpenCV` `MediaPipe` `Python`
-
-</td>
-<td valign="top">
-
-### 🧩 REA Intelligence
-
-Software investigation and architecture-analysis concept.
-
-`Software Analysis` `Architecture`
-
-</td>
-</tr>
-<tr>
-<td valign="top">
-
-### 🤖 Robotic Hand Gesture Control
-
-Hand tracking and browser-based robotic-hand visualization experiments.
-
-`MediaPipe` `OpenCV` `3D Visualization`
-
-</td>
-<td valign="top">
-
-### 🚗 Smart Parking System
-
-Sensor-based parking-slot detection and automated gate-control project.
-
-`Arduino` `Sensors` `Servo Control`
-
-</td>
-</tr>
-<tr>
-<td valign="top">
-
-### 📡 Mini Radar System
-
-Ultrasonic distance measurement and servo-scanning project.
-
-`Arduino` `ESP12E` `HC-SR04`
-
-</td>
-<td valign="top">
-
-### 🌦️ Nashik Weather Monitor
-
-Weather-information and forecast dashboard experiment.
-
-`API Integration` `Frontend` `Data Visualization`
-
-</td>
-</tr>
-</table>
-
-### Additional Academic & Development Work
-
-| Project / Study | Technical Domain |
-|---|---|
-| Electrical Load Forecasting | Energy Analytics |
-| PID DC Motor Speed Control | Control Engineering |
-| EV Traction Inverter | Power Electronics |
-| Electricity Generation from Waste | Renewable Energy |
-| Arduino–ESP8266 Communication | Embedded Systems |
-| Servo Motor Control | Automation |
-| EVA Architecture | Software Architecture |
-| Spotify Interface Clone | Frontend Development |
-| Navratri Animation | Web Animation |
-| GYMINTEL | Business Software Concept |
-| CampusLoop | Software Initiative |
+</details>
 
 <div align="center">
 
-[![Explore Repositories](https://img.shields.io/badge/EXPLORE%20MY%20REPOSITORIES-B77C52?style=for-the-badge&logo=github&logoColor=white)](https://github.com/iamprince3?tab=repositories)
+[![Repositories](https://img.shields.io/badge/EXPLORE-ALL%20REPOSITORIES-B77C52?style=for-the-badge&logo=github)](https://github.com/iamprince3?tab=repositories)
 
 </div>
 
-> Projects include academic studies, experiments, prototypes and development initiatives. Completion and performance claims depend on their respective technical documentation.
+---
+
+## ◈ Certifications & Courses
+
+### ⚡ Electrical Engineering
+
+- **DIYguru** — Battery and Battery Management Systems, Grade A+
+- **DIYguru** — Electric 2-Wheeler Diagnosis and Service
+- **Udemy** — Ultimate MATLAB-Simulink for Electrical Engineering, 27.5 hours
+
+### 🧠 AI & Cloud
+
+- **Oracle** — OCI 2025 Certified AI Foundations Associate
+- **Google** — 5-Day AI Agents Intensive Course
+
+### 🏭 Industry Job Simulations
+
+- **Siemens Mobility** — Operations Industrial Engineer
+- **GE Aerospace** — Explore Engineering
+- **AWS** — Solutions Architecture
+- **Tata** — ESG
+- **Connecticut National Guard** — Maintenance & Logistics
+
+### 📊 Business & Leadership
+
+- **Aspire Institute** — Aspire Leaders Program
+- **Wizard Tech Computer Academy** — ADCA
+- **NPTEL coursework** — Innovation, Business Models & Entrepreneurship
+- Additional learning: Power BI, Advanced Excel, Tally Prime and GST
+
+Job simulations represent educational experiences, not employment.
 
 ---
 
-## ◈ 06 — CERTIFICATIONS & PROFESSIONAL LEARNING
+## ◈ Education
 
-<div align="center">
+### Sandip University
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:242424,50:664C38,100:B77C52&height=65&text=KNOWLEDGE%20%26%20CREDENTIALS&fontSize=23&fontColor=F5E6D3" width="100%"/>
+**B.Tech Electrical Engineering | 2024–2028**
 
-</div>
-
-### ⚡ Electrical Engineering & EV
-
-| Organization | Certification / Course |
-|---|---|
-| DIYguru | Battery and Battery Management Systems — Grade A+ |
-| DIYguru | Electric 2-Wheeler Diagnosis and Service |
-| Udemy | Ultimate MATLAB-Simulink for Electrical Engineering — 27.5 Hours |
-
-### 🧠 Artificial Intelligence & Cloud
-
-| Organization | Certification / Course |
-|---|---|
-| Oracle | OCI 2025 Certified AI Foundations Associate |
-| Google | 5-Day AI Agents Intensive Course |
-| AWS / Forage | Solutions Architecture Job Simulation |
-
-### 🏭 Engineering & Industry Exposure
-
-| Organization | Learning Experience |
-|---|---|
-| Siemens Mobility / Forage | Operations Industrial Engineer Job Simulation |
-| GE Aerospace / Forage | Explore Engineering Job Simulation |
-| Tata / Forage | ESG Job Simulation |
-| Connecticut National Guard / Forage | Black Hawk Maintenance & Logistics Job Simulation |
-
-### 📊 Business, Leadership & Digital Skills
-
-| Organization / Platform | Programme |
-|---|---|
-| Aspire Institute | Aspire Leaders Program — Organizational Leadership |
-| Wizard Tech Computer Academy | Advanced Diploma in Computer Applications |
-| Professional Learning | Advanced Excel |
-| Professional Learning | Power BI & Data Analytics |
-| Professional Learning | Tally Prime with GST |
-
-### 📚 Additional Academic Learning
-
-- NPTEL — Innovation, Business Models & Entrepreneurship
-- Industrial automation fundamentals
-- Engineering mathematics
-- Embedded systems
-- Control engineering
-- AI-assisted software development
-
-> Job simulations are educational experiences, not employment or professional licences.
-
----
-
-## ◈ 07 — ACADEMIC JOURNEY
-
-<table>
-<tr>
-<td width="20%" align="center">
-
-### 2024–2028
-
-</td>
-<td>
-
-### Sandip University, Nashik
-
-**Bachelor of Technology — Electrical Engineering**
-
-- Electrical and Electronics Engineering
-- Third-year undergraduate
-- Class Representative experience
-- Semester III SGPA: 8.95
-- Semester IV SGPA: 9.13
-
-</td>
-</tr>
-<tr>
-<td align="center">
-
-### 2026
-
-</td>
-<td>
-
-### Aspire Institute
-
-Aspire Leaders Program — Organizational Leadership
-
-</td>
-</tr>
-<tr>
-<td align="center">
-
-### 2022–2023
-
-</td>
-<td>
+Power Electronics, Electrical Machines, Control Systems, Power Systems, Renewable Energy and Embedded Systems.
 
 ### Wizard Tech Computer Academy
 
-Advanced Diploma in Computer Applications
-
-</td>
-</tr>
-<tr>
-<td align="center">
-
-### 2022–2024
-
-</td>
-<td>
+**Advanced Diploma in Computer Applications | 2022–2023**
 
 ### High School Mashrak
 
-Higher Secondary Education — Science  
-Academic Score: 84%
+**Higher Secondary — Science | 2022–2024**
 
-</td>
-</tr>
-</table>
-
-### Engineering Coursework
-
-| Core Electrical | Applied Engineering |
-|---|---|
-| Electrical Machines I & II | Power Electronics |
-| Power Systems | Control Systems |
-| Electrical Measurements | Embedded Systems |
-| Energy Resources & Generation | Digital Technology |
-| Engineering Mathematics | Forecasting & Planning Methods |
-| Material Science | Renewable Energy |
-| Environmental Studies | Industrial Automation Fundamentals |
+Academic score: 84%.
 
 ---
 
-## ◈ 08 — INNOVATION, EVENTS & LEADERSHIP
-
-<table>
-<tr>
-<td width="50%" valign="top">
+## ◈ Events & Leadership
 
 ### Smart India Hackathon 2026
 
-**Team:** Terra Nexx  
-**Project:** FARIS  
-**Problem Statement:** SIH26007
+**Team Terra Nexx | FARIS | SIH26007**
 
-Engineering work focused on mine-vehicle safety under fog and low-visibility conditions.
+Engineering innovation for mine-vehicle safety under low-visibility conditions.
 
-</td>
-<td width="50%" valign="top">
+### Aspire Leaders Program — 2026
+
+Organizational leadership, teamwork and professional development.
 
 ### Academic Leadership
 
-**Class Representative**
-
-Experience coordinating academic activities, student communication and classroom responsibilities.
-
-</td>
-</tr>
-<tr>
-<td valign="top">
-
-### Aspire Leaders Program
-
-Leadership development, organizational thinking, teamwork and professional growth.
-
-</td>
-<td valign="top">
-
-### Engineering Innovation
-
-Independent exploration of technical projects, product architecture, engineering simulations and startup-oriented technology solutions.
-
-</td>
-</tr>
-</table>
+Class Representative experience, academic coordination and student communication.
 
 ---
 
-## ◈ 09 — PROFESSIONAL EXPERIENCE
+## ◈ Professional Experience
 
-My professional experience extends across financial-product communication, accounting, computer education and technical project development.
+Experience across accounting, computer education, financial-product communication and business analytics.
 
-| Organization | Role | Period |
-|---|---|---|
-| ZFunds | Mutual Fund Advisory | May 2022 – Aug 2025 |
-| GroMo | Financial Product Marketing | Mar 2021 – Aug 2025 |
-| Akash Industries | Accounts Assistant | Mar 2024 – Jan 2025 |
-| J P Public School | Computer Teacher | Jan 2023 – Feb 2024 |
+- **Akash Industries** — Accounts Assistant
+- **J P Public School** — Computer Teacher
+- **Financial product marketing and advisory** — Previous experience
 
 ### Professional Capabilities
 
-<div align="center">
-
-![Leadership](https://img.shields.io/badge/LEADERSHIP-B77C52?style=for-the-badge)
-![Communication](https://img.shields.io/badge/COMMUNICATION-45403B?style=for-the-badge)
-![Strategy](https://img.shields.io/badge/STRATEGIC%20PLANNING-655448?style=for-the-badge)
-![Problem Solving](https://img.shields.io/badge/PROBLEM%20SOLVING-B77C52?style=for-the-badge)
-![Teamwork](https://img.shields.io/badge/TEAM%20COLLABORATION-45403B?style=for-the-badge)
-![Project Management](https://img.shields.io/badge/PROJECT%20COORDINATION-655448?style=for-the-badge)
-![Analytics](https://img.shields.io/badge/ANALYTICAL%20THINKING-B77C52?style=for-the-badge)
-
-</div>
+![Leadership](https://img.shields.io/badge/Leadership-B77C52?style=flat-square)
+![Communication](https://img.shields.io/badge/Communication-45403B?style=flat-square)
+![Strategy](https://img.shields.io/badge/Strategic%20Planning-B77C52?style=flat-square)
+![Teamwork](https://img.shields.io/badge/Teamwork-45403B?style=flat-square)
+![Analytics](https://img.shields.io/badge/Analytical%20Thinking-B77C52?style=flat-square)
 
 ---
 
-## ◈ 10 — ENGINEERING DEVELOPMENT ROADMAP
-
-```mermaid
-flowchart TD
-    A[Electrical Engineering] --> B[Power Systems]
-    A --> C[Electric Vehicles]
-    A --> D[Automation]
-    A --> E[Artificial Intelligence]
-
-    B --> F[Renewable Integration]
-    B --> G[Power Electronics]
-
-    C --> H[Battery Modelling]
-    C --> I[Battery Management Systems]
-
-    D --> J[Embedded Systems]
-    D --> K[PLC / SCADA / DCS]
-
-    E --> L[Engineering Analytics]
-    E --> M[Intelligent Software]
-
-    F --> N[Intelligent Energy Systems]
-    G --> N
-    H --> N
-    I --> N
-    J --> N
-    K --> N
-    L --> N
-    M --> N
-
-    style A fill:#B77C52,color:#ffffff,stroke:#D7AA82
-    style N fill:#B77C52,color:#ffffff,stroke:#D7AA82
-```
-
-### Current Learning Priorities
-
-- Advanced MATLAB and Simulink modelling
-- Renewable energy and inverter-control engineering
-- Battery estimation and management algorithms
-- PLC, SCADA and industrial control
-- Embedded-system architecture
-- Power-system stability
-- Engineering validation and technical documentation
-
----
-
-## ◈ 11 — GITHUB INTELLIGENCE DASHBOARD
+## ◈ GitHub Activity
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=iamprince3&show_icons=true&hide_border=true&bg_color=171717&title_color=D7AA82&icon_color=B77C52&text_color=EADBCD&rank_icon=github" width="49%" alt="GitHub stats"/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=iamprince3&layout=compact&hide_border=true&bg_color=171717&title_color=D7AA82&text_color=EADBCD&langs_count=8" width="41%" alt="Programming languages"/>
+<img src="https://streak-stats.demolab.com?user=iamprince3&hide_border=true&background=171717&ring=B77C52&fire=D7AA82&currStreakLabel=D7AA82&sideLabels=EADBCD&dates=A69A8E" width="75%" alt="Contribution streak"/>
 
 <br/><br/>
 
-<img src="https://streak-stats.demolab.com?user=iamprince3&hide_border=true&background=171717&ring=B77C52&fire=D7AA82&currStreakLabel=D7AA82&sideLabels=EADBCD&dates=A69A8E&currStreakNum=FFFFFF&sideNums=EADBCD" width="80%" alt="GitHub streak"/>
-
-</div>
-
----
-
-## ◈ 12 — ENGINEERING ACTIVITY GRAPH
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=iamprince3&bg_color=171717&color=D7AA82&line=B77C52&point=FFFFFF&area=true&area_color=664C38&hide_border=true&custom_title=Engineering%20Development%20Activity" width="100%" alt="GitHub activity graph"/>
-
-</div>
-
----
-
-## ◈ 13 — ANIMATED CONTRIBUTION MATRIX
-
-<div align="center">
-
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/iamprince3/iamprince3/output/github-contribution-grid-snake-dark.svg"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/iamprince3/iamprince3/output/github-contribution-grid-snake.svg"/>
-  <img alt="Animated GitHub contribution matrix" src="https://raw.githubusercontent.com/iamprince3/iamprince3/output/github-contribution-grid-snake.svg" width="100%"/>
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/iamprince3/iamprince3/output/github-contribution-grid-snake-dark.svg"/>
+<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/iamprince3/iamprince3/output/github-contribution-grid-snake.svg"/>
+<img src="https://raw.githubusercontent.com/iamprince3/iamprince3/output/github-contribution-grid-snake.svg" width="100%" alt="Animated contribution snake"/>
 </picture>
 
 </div>
 
----
-
-## ◈ 14 — 3D CONTRIBUTION VISUALIZATION
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/iamprince3/iamprince3/main/profile-3d-contrib/profile-night-view.svg" width="100%" alt="3D GitHub contribution calendar"/>
-
-</div>
+<!-- Add 3D calendar here after successful workflow -->
 
 ---
 
-## ◈ 15 — LANGUAGES & COLLABORATION
+## ◈ Career Interests
+
+Electric Vehicles • Battery Management Systems • Renewable Energy • Power Electronics • Power Systems • Industrial Automation • Intelligent Engineering Systems
 
 <div align="center">
 
-![Hindi](https://img.shields.io/badge/HINDI-B77C52?style=for-the-badge)
-![English](https://img.shields.io/badge/ENGLISH-45403B?style=for-the-badge)
-![Marathi](https://img.shields.io/badge/MARATHI-655448?style=for-the-badge)
-![Sanskrit](https://img.shields.io/badge/SANSKRIT-B77C52?style=for-the-badge)
-![German](https://img.shields.io/badge/GERMAN%20%7C%20ELEMENTARY-45403B?style=for-the-badge)
+<h3>DESIGN · SIMULATE · VALIDATE · INNOVATE</h3>
+
+[![LinkedIn](https://img.shields.io/badge/LET'S%20CONNECT-LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/prince-kumar782)
 
 </div>
-
-### Open to Opportunities
-
-- Electrical Engineering Internships
-- EV and Battery Systems
-- Renewable Energy
-- Power Electronics
-- Power Systems Engineering
-- Industrial Automation
-- Embedded Systems and IoT
-- Research and Technical Collaboration
-
----
-
-## ◈ 16 — CONNECT WITH ME
-
-<div align="center">
-
-[![GitHub](https://img.shields.io/badge/GITHUB-EXPLORE%20MY%20WORK-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/iamprince3)
-
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-CONNECT%20PROFESSIONALLY-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/prince-kumar782)
-
-<br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3500&pause=1200&color=B77C52&center=true&vCenter=true&width=750&lines=Engineering+with+Purpose.;Learning+through+Innovation.;Building+Intelligent+Energy+Solutions." alt="Closing animation"/>
-
-### ENGINEERING TODAY. INNOVATING TOMORROW.
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:D7AA82,40:996644,70:373330,100:141414&height=150&section=footer" width="100%"/>
-
-</div>
-
-<!-- END OF ENGINEERING PORTFOLIO -->
