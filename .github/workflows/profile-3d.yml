@@ -1,5 +1,5 @@
 
-name: 3D GitHub Contribution Calendar
+name: Engineering 3D Calendar
 
 on:
   schedule:
@@ -9,24 +9,37 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: engineering-3d-calendar
+  cancel-in-progress: false
+
 jobs:
   generate:
     runs-on: ubuntu-latest
 
     steps:
-      - uses: actions/checkout@v4
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          ref: main
 
-      - name: Generate 3D Contributions
-        uses: yoshi389111/github-profile-3d-contrib@0.7.1
+      - name: Generate 3D calendar
+        uses: yoshi389111/github-profile-3d-contrib@latest
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           USERNAME: iamprince3
 
-      - name: Commit Generated Assets
+      - name: Validate generated image
+        run: |
+          test -s profile-3d-contrib/profile-night-view.svg
+
+      - name: Save generated calendar
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add profile-3d-contrib/
-          git diff --cached --quiet || git commit -m "Update 3D contribution calendar"
-          git pull --rebase
-          git push
+          if ! git diff --cached --quiet; then
+            git commit -m "Update 3D contribution calendar"
+            git pull --rebase origin main
+            git push origin main
+          fi
