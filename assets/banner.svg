@@ -1,1 +1,101 @@
 
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="300" viewBox="0 0 1000 300">
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1">
+      <stop stop-color="#111111"/>
+      <stop offset="1" stop-color="#30251E"/>
+    </linearGradient>
+
+    <linearGradient id="metal">
+      <stop stop-color="#996644"/>
+      <stop offset=".5" stop-color="#F5D6B8"/>
+      <stop offset="1" stop-color="#B77C52"/>
+    </linearGradient>
+
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M30 0H0V30" fill="none" stroke="#B77C52" opacity=".09"/>
+    </pattern>
+
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <rect width="1000" height="300" rx="18" fill="url(#bg)"/>
+  <rect width="1000" height="300" fill="url(#grid)"/>
+
+  <g fill="none" stroke="#B77C52" opacity=".5">
+    <path d="M0 35H180L210 65H320"/>
+    <path d="M0 65H130L160 95H250"/>
+    <path d="M0 245H180L210 215H300"/>
+    <path d="M1000 35H850L820 65H720"/>
+    <path d="M1000 265H850L820 235H720"/>
+  </g>
+
+  <g fill="#F5D6B8" filter="url(#glow)">
+    <circle r="4">
+      <animateMotion dur="4s" repeatCount="indefinite"
+        path="M0 35H180L210 65H320"/>
+    </circle>
+    <circle r="3">
+      <animateMotion dur="5s" repeatCount="indefinite"
+        path="M1000 35H850L820 65H720"/>
+    </circle>
+    <circle r="4">
+      <animateMotion dur="6s" repeatCount="indefinite"
+        path="M0 245H180L210 215H300"/>
+    </circle>
+  </g>
+
+  <g transform="translate(850 150)" fill="none">
+    <circle r="72" stroke="#5A4232"/>
+    <circle r="59" stroke="#B77C52" stroke-dasharray="80 35">
+      <animateTransform attributeName="transform" type="rotate"
+        from="0" to="360" dur="12s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="44" stroke="#D7AA82" stroke-dasharray="30 20">
+      <animateTransform attributeName="transform" type="rotate"
+        from="360" to="0" dur="8s" repeatCount="indefinite"/>
+    </circle>
+
+    <path d="M-29 0H-12L0 -24L12 24L22 0H29"
+      stroke="#F5D6B8" stroke-width="2" filter="url(#glow)"/>
+  </g>
+
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="70" y="88" font-size="15" letter-spacing="5" fill="#B77C52">
+      ENGINEERING OS / SYSTEM ONLINE
+    </text>
+
+    <text x="70" y="158" font-size="64" font-weight="bold" fill="url(#metal)">
+      PRINCE KUMAR
+    </text>
+
+    <text x="73" y="193" font-size="21" fill="#EEEEEE" letter-spacing="2">
+      ELECTRICAL ENGINEERING
+    </text>
+
+    <text x="73" y="225" font-size="15" fill="#D7AA82">
+      EV • BMS • POWER SYSTEMS • AI • AUTOMATION
+    </text>
+
+    <text x="73" y="270" font-size="12" letter-spacing="3" fill="#9F9186">
+      DESIGN / SIMULATE / VALIDATE / INNOVATE
+    </text>
+  </g>
+
+  <rect x="73" y="242" width="620" height="2" fill="#503829"/>
+
+  <rect x="73" y="242" width="100" height="2" fill="#F5D6B8" filter="url(#glow)">
+    <animate attributeName="x" values="73;593;73" dur="6s" repeatCount="indefinite"/>
+  </rect>
+
+  <circle cx="940" cy="270" r="5" fill="#76D9A0">
+    <animate attributeName="opacity" values="1;.2;1" dur="2s" repeatCount="indefinite"/>
+  </circle>
+</svg>
+
