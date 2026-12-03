@@ -1,77 +1,54 @@
 
-<!-- PREMIUM ENGINEERING PORTFOLIO -->
+<!-- PRINCE KUMAR | PREMIUM ENGINEERING PORTFOLIO -->
 
-<div align="center">
+<!-- CINEMATIC ANIMATED HERO -->
 
-  <img src="assets/hero.gif"
-       width="100%"
-       alt="Engineering Portfolio"/>
+<p align="center">
+<img src="./assets/hero.gif" width="100%" alt="Prince Kumar - Animated Engineering Portfolio"/>
+</p>
 
-  <img src="assets/overview.gif"
-       width="100%"
-       alt="Engineering Skills"/>
+<!-- ABOUT ME AND TECHNICAL SKILLS -->
 
-  <img src="assets/projects.png"
-       width="100%"
-       alt="Engineering Projects"/>
+<p align="center">
+<img src="./assets/overview.gif" width="100%" alt="About Me and Core Engineering Skills"/>
+</p>
 
-  <img src="assets/journey.png"
-       width="100%"
-       alt="Education, Certifications and Experience"/>
+<!-- FEATURED ENGINEERING PROJECTS -->
 
-</div>
+<p align="center">
+<img src="./assets/projects.png" width="100%" alt="Featured Engineering Projects"/>
+</p>
+
+<!-- EDUCATION, EXPERIENCE, CERTIFICATIONS AND EVENTS -->
+
+<p align="center">
+<img src="./assets/journey.png" width="100%" alt="Education, Experience, Certifications and Hackathons"/>
+</p>
 
 <!-- INTELLIGENT ENERGY LAB -->
 
-<div align="center">
-
-  <img src="assets/engineering-lab.svg"
-       width="100%"
-       alt="Animated Intelligent Energy Lab"/>
-
-</div>
+<p align="center">
+<img src="./assets/engineering-lab.svg" width="100%" alt="Animated Intelligent Energy Lab"/>
+</p>
 
 <!-- ELECTRIC MOBILITY EXPERIENCE -->
 
-<div align="center">
+<p align="center">
+<img src="./assets/electric-mobility.svg" width="100%" alt="Animated Electric Mobility Experience"/>
+</p>
 
-  <img src="assets/electric-mobility.svg"
-       width="100%"
-       alt="Animated Electric Mobility Experience"/>
-
-</div>
-
-<!-- GITHUB CONTRIBUTION ACTIVITY -->
+<!-- ANIMATED GITHUB CONTRIBUTIONS -->
 
 <h2 align="center">Contribution Activity</h2>
 
-<div align="center">
+<p align="center">
+<img src="https://raw.githubusercontent.com/iamprince3/iamprince3/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Animated GitHub Contribution Activity"/>
+</p>
 
-  <picture>
+<!-- ANIMATED ENGINEERING FOOTER -->
 
-    <source
-      media="(prefers-color-scheme: dark)"
-      srcset="https://raw.githubusercontent.com/iamprince3/iamprince3/output/github-contribution-grid-snake-dark.svg"/>
+<p align="center">
+<img src="./assets/footer.svg" width="100%" alt="Engineering for a cleaner, smarter, more electric world"/>
+</p>
 
-    <source
-      media="(prefers-color-scheme: light)"
-      srcset="https://raw.githubusercontent.com/iamprince3/iamprince3/output/github-contribution-grid-snake.svg"/>
-
-    <img
-      src="https://raw.githubusercontent.com/iamprince3/iamprince3/output/github-contribution-grid-snake.svg"
-      width="100%"
-      alt="Animated Contribution Activity"/>
-
-  </picture>
-
-</div>
-
-<!-- ANIMATED FOOTER -->
-
-<div align="center">
-
-  <img src="assets/footer.svg"
-       width="100%"
-       alt="Engineering for a cleaner smarter electric world"/>
-
-</div>
+<!-- END OF ENGINEERING PORTFOLIO -->
