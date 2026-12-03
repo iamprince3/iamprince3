@@ -52,3 +52,10 @@
 </p>
 
 <!-- END OF ENGINEERING PORTFOLIO -->
+
+
+<!-- CINEMATIC ENGINEERING EXPERIENCE -->
+
+<p align="center">
+<img src="./assets/engineering-cinematic.gif" width="100%" alt="Cinematic Engineering Experience"/>
+</p>
