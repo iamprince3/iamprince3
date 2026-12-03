@@ -59,3 +59,13 @@
 <p align="center">
 <img src="./assets/engineering-cinematic.gif" width="100%" alt="Cinematic Engineering Experience"/>
 </p>
+
+<!-- FUTURE CITY & EV DIGITAL TWIN -->
+
+<p align="center">
+<img src="./assets/ev-future-city.gif" width="100%" alt="Engineering Future City and EV Digital Twin"/>
+</p>
+
+<p align="center">
+<strong>The Future of Energy, Mobility & Intelligence</strong>
+</p>
