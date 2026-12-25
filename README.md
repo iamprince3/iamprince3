@@ -1,52 +1,76 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="Prince Kumar | Electrical Engineering, Energy and Automation" width="100%">
+  <picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/universe/hero.webp"><img src="assets/universe/hero.gif" width="100%" alt="Prince Kumar | Engineering Universe. Portrait and animated electric-mobility scene."></picture>
 </p>
 
-# Prince Kumar
+# Prince Kumar · Engineering Universe
 
-**Electrical Engineering undergraduate at Sandip University, Nashik**  
-Industrial automation · Power systems · Renewable energy
+**Powering ideas. Building the future.**<br>
+Electrical Engineering undergraduate at Sandip University, Nashik. I explore energy systems, automation and electrical mobility through models, simulations and documented tests.
 
-I build and test engineering simulations. My projects show not just what the interface looks like, but how the system responds to a fault, a load spike, or a change in operating conditions.
+[Public GitHub projects](https://github.com/iamprince3?tab=repositories) · [LinkedIn](https://www.linkedin.com/in/prince-kumar782)
 
-[**Explore my repositories**](https://github.com/iamprince3?tab=repositories) · [**Connect on LinkedIn**](https://www.linkedin.com/in/prince-kumar782)
+## The Grand Hall
 
-## Start here
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/universe/grand-hall.webp"><img src="assets/universe/grand-hall.gif" width="100%" alt="Four animated doors: Engineering Lab, Innovation Vault, Professional Archive and My Journey"></picture>
 
-| Project | What to look at |
-| --- | --- |
-| [**AQUORA**](https://github.com/iamprince3/AQUORA) · Process control | A three-tank CODESYS simulation with a native HMI and a separate Python dashboard. Start with the [engineering documentation](https://github.com/iamprince3/AQUORA/tree/main/documentation) for controller behavior, alarms and historian records. |
-| [**EON**](https://github.com/iamprince3/EON) · Smart grids | An academic workstation for power flow, dispatch, frequency control and battery scheduling. The v1.0.0 release documents benchmark comparisons and 35 passing backend tests. |
-| [**PLC Peak Load Management**](https://github.com/iamprince3/PLC-Peak-Load-Management) · Industrial energy | Compares fixed and adaptive load shedding across 20 simulated loads. In the documented scenario, adaptive control kept an 850 kW baseline peak to 700 kW. |
-| [**Multi-Drive Conveyor Synchronization**](https://github.com/iamprince3/Multi-Drive-Conveyor-Synchronization) · PLC motion sequencing | CODESYS case study showing three virtual drives, coordinated startup and shutdown, and a simulated jam. See the [engineering report](https://github.com/iamprince3/Multi-Drive-Conveyor-Synchronization/blob/main/docs/Conveyor_Engineering_Report.pdf) for the sequence and validation limits. |
-| [**SORTIVA**](https://github.com/iamprince3/SORTIVA) · Warehouse robotics | A warehouse fleet simulator with routing, energy estimates and a control-room dashboard. Compares dispatch policies across different fleet sizes without claiming a universal winner. |
+[Engineering Lab](#engineering-lab) · [Innovation Vault](#innovation-vault) · [Professional Archive](#professional-archive) · [My Journey](#my-journey)
 
-These are academic software prototypes and simulations. Their results are not evidence of physical commissioning or industrial deployment.
+## Engineering Lab
 
-## From the projects
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/universe/engineering-lab.webp"><img src="assets/universe/engineering-lab.gif" width="100%" alt="Four concept animations: moving solar panels, EV battery energy flow, industrial robot and power-system circuits"></picture>
 
-<p align="center">
-  <a href="https://github.com/iamprince3/AQUORA"><img src="https://raw.githubusercontent.com/iamprince3/AQUORA/main/assets/runtime/01-automatic-pi-dashboard.png" width="48%" alt="AQUORA: live view of the independent Python tank-level simulator and trend charts"></a>
-  <a href="https://github.com/iamprince3/EON"><img src="https://raw.githubusercontent.com/iamprince3/EON/main/assets/screenshots/02-grid-studio.png" width="48%" alt="EON: Grid Studio screenshot from the power-flow workspace"></a>
-</p>
+These are visual studies, not live readings. My areas of focus are power systems and storage, power electronics, and industrial automation. I work with CODESYS, Ladder Logic, Structured Text, HMI, Python, MATLAB/Simulink, SQLite and Git. I use Excel and Power BI for analytics.
 
-<p align="center">AQUORA’s Python simulation dashboard (left) · EON’s Grid Studio (right)</p>
+## Innovation Vault
 
-- [Watch AQUORA’s accelerated PI simulation](https://github.com/iamprince3/AQUORA/blob/main/assets/runtime/automatic-pi-accelerated.webp)
-- [Watch the conveyor HMI snapshot animation](https://github.com/iamprince3/Multi-Drive-Conveyor-Synchronization/blob/main/assets/targetvisu-snapshots.gif)
+<a href="https://github.com/iamprince3/EON"><img src="assets/universe/eon-card.webp" width="100%" alt="EON: genuine Grid Studio screenshot from the power-flow workspace"></a>
 
-## Tools I use
+**[EON](https://github.com/iamprince3/EON)** · Academic smart-grid workstation for power flow, dispatch and frequency control. The v1.0.0 report documents benchmark comparisons and 35 passing backend tests.
 
-- **Automation:** CODESYS, Ladder Logic, Structured Text, HMI, alarm and trace diagnostics
-- **Power and energy:** Power-flow simulation, dispatch, battery scheduling, MATLAB/Simulink
-- **Software and validation:** Python, SQLite, FastAPI, React, TypeScript, Git, automated tests
+<a href="https://github.com/iamprince3/AQUORA"><img src="assets/universe/aquora-card.webp" width="100%" alt="AQUORA: genuine screenshot of the independent Python tank-simulation dashboard"></a>
+
+**[AQUORA](https://github.com/iamprince3/AQUORA)** · A native CODESYS three-tank prototype and a separate Python dashboard with historian. [Engineering documentation](https://github.com/iamprince3/AQUORA/tree/main/documentation).
+
+<a href="https://github.com/iamprince3/Multi-Drive-Conveyor-Synchronization"><img src="assets/universe/conveyor-card.webp" width="100%" alt="Conveyor: genuine CODESYS HMI showing the simulated C2 jam state"></a>
+
+**[Multi-Drive Conveyor](https://github.com/iamprince3/Multi-Drive-Conveyor-Synchronization)** · Three virtual drives. In the simulated Conveyor 2 jam, their speed readings reached 0.00 m/s. [HMI animation](https://github.com/iamprince3/Multi-Drive-Conveyor-Synchronization/blob/main/assets/targetvisu-snapshots.gif) · [Engineering report](https://github.com/iamprince3/Multi-Drive-Conveyor-Synchronization/blob/main/docs/Conveyor_Engineering_Report.pdf).
 
 <details>
-<summary>GitHub contribution activity</summary>
+<summary>More documented public projects</summary>
+
+**Power and controls:** [PLC Peak Load Management](https://github.com/iamprince3/PLC-Peak-Load-Management) · [Compressed Air Management](https://github.com/iamprince3/Intelligent-Compressed-Air-Management) · [VoltNexX](https://github.com/iamprince3/VoltNexX)
+
+**Robotics:** [SORTIVA fleet simulator](https://github.com/iamprince3/SORTIVA) · [Robotic Hand browser prototype](https://github.com/iamprince3/Robotic-Hand-Gesture-Control)
+
+**Design studies:** [SANDIPOTSAV 2027](https://github.com/iamprince3/SANDIPOTSAV-2027) · [Simhastha Kumbh planning concept](https://github.com/iamprince3/Simhastha-Kumbh-2027) · [VASTURYA exterior study](https://github.com/iamprince3/VASTURYA) · [SonicFlow interface prototype](https://github.com/iamprince3/SonicFlow)
+
+</details>
+
+The work above is academic simulation, prototyping or design, not a claim of physical commissioning.
+
+## Professional Archive
+
+**Siemens PLC and TIA Portal Essentials** · Packt, via Coursera · December 2026<br>
+**Battery and Battery Management Systems** · DIYguru · Listed on résumé<br>
+**MATLAB/Simulink for Electrical Engineering** · Udemy · Listed on résumé
+
+## My Journey
+
+- **Sandip University, Nashik** · B.Tech Electrical Engineering, expected 2028.
+- **InternNova** · Virtual PLC programming internship and simulation documentation, December 2026.
+- **Previous experience** · Accounts Assistant at Akash Industries and Computer Teacher at JP Public School.
+- **Industry exposure** · University visit to EL-Tech Controls for switchgear assembly and testing.
+- **Learning now** · TIA Portal, PLC diagnostics, SCADA communications and energy-aware control.
+
+## Contribution Activity
+
+GitHub API snapshot, 25 December 2026: **32 public repositories**, including this profile and one public fork.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/iamprince3/iamprince3/output/github-contribution-grid-snake-dark.svg">
-  <img alt="Animated visualization of Prince Kumar's GitHub contribution grid" src="https://raw.githubusercontent.com/iamprince3/iamprince3/output/github-contribution-grid-snake.svg" width="100%">
+  <img src="https://raw.githubusercontent.com/iamprince3/iamprince3/output/github-contribution-grid-snake.svg" width="100%" alt="Animated GitHub contribution grid generated from real GitHub activity">
 </picture>
 
-</details>
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/universe/footer.webp"><img src="assets/universe/footer.gif" width="100%" alt="Cinematic loop of solar generation, EV, an industrial robot and orbital energy flow"></picture>
+
+**Ideas deserve to become reality.**

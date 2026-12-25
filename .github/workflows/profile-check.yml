@@ -1,0 +1,22 @@
+name: Validate profile assets
+
+on:
+  pull_request:
+    paths: ['README.md', 'assets/**', 'scripts/validate_profile.py', '.github/workflows/**']
+  push:
+    branches: [main]
+    paths: ['README.md', 'assets/**', 'scripts/validate_profile.py', '.github/workflows/**']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - run: python3 scripts/validate_profile.py --remote
