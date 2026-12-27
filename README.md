@@ -7,7 +7,47 @@
 **Powering ideas. Building the future.**<br>
 Electrical Engineering undergraduate at Sandip University, Nashik. I explore energy systems, automation and electrical mobility through models, simulations and documented tests.
 
-[Public GitHub projects](https://github.com/iamprince3?tab=repositories) · [LinkedIn](https://www.linkedin.com/in/prince-kumar782)
+[Engineering Universe](https://iamprnc3.pages.dev/) · [Public GitHub projects](https://github.com/iamprince3?tab=repositories) · [LinkedIn](https://www.linkedin.com/in/prince-kumar782)
+
+## Engineering Dashboard
+
+<p align="center"><img src="assets/telemetry/engineering-telemetry.svg" width="100%" alt="GitHub public activity snapshot: 39 public repositories, 37 non-forks, four received stars, 369 visible contributions, 32 active days, zero followers"></p>
+
+**39** public repositories · **37** non-fork repositories · **4** public repository stars · **369** visible contributions in the past 365 calendar days.
+
+[Live GitHub activity](https://github.com/iamprince3#js-contribution-activity) · [Public repository list](https://github.com/iamprince3?tab=repositories) · [Data snapshot](assets/telemetry/public-activity.json)
+
+<p align="center"><img src="assets/telemetry/contribution-city.svg" width="100%" alt="3D-style isometric chart of the actual public GitHub contribution calendar, December 28 2025 to December 27 2026; 369 visible contributions over 32 active days"></p>
+
+Each tile represents one actual calendar day; the column height is proportional to the square root of that day's contribution count. Colors reflect the GitHub calendar's original activity levels. Snapshot: 27 December 2026. The native GitHub calendar and existing animated contribution grid remain available for current activity.
+
+## Featured Engineering Systems
+
+Three recent projects from the portfolio, supported by native project screenshots or rendered model views.
+
+### [SYNCHRONEX](https://github.com/iamprince3/SYNCHRONEX)
+
+<a href="https://github.com/iamprince3/SYNCHRONEX"><img src="https://raw.githubusercontent.com/iamprince3/SYNCHRONEX/main/Screenshots/Native_HMI/01_VISU_Main_Live.jpg" width="78%" alt="Native CODESYS visualization of the simulated distribution system"></a>
+
+Intelligent power distribution and load management. Native Ladder Diagram, virtual sources, demand allocation, alarms and trace.
+
+[Ladder Logic documentation](https://github.com/iamprince3/SYNCHRONEX/blob/main/Documentation/SYNCHRONEX_Ladder_Logic.pdf) · [Technical report](https://github.com/iamprince3/SYNCHRONEX/blob/main/Documentation/SYNCHRONEX_Technical_Report.pdf)
+
+### [AXIOM6](https://github.com/iamprince3/AXIOM6-Robot-Simulation)
+
+<a href="https://github.com/iamprince3/AXIOM6-Robot-Simulation"><img src="https://raw.githubusercontent.com/iamprince3/AXIOM6-Robot-Simulation/main/Screenshots/AXIOM6_NATIVE_HMI_Live.png" width="78%" alt="Actual native PLC visualization of AXIOM6 robot simulation"></a>
+
+Virtual robotic motion and kinematic simulation with documented PLC and Blender evidence.
+
+[Repository and evidence](https://github.com/iamprince3/AXIOM6-Robot-Simulation)
+
+### [PRINCE GIGA EV](https://github.com/iamprince3/PRINCE-GIGA-EV)
+
+<a href="https://github.com/iamprince3/PRINCE-GIGA-EV"><img src="https://raw.githubusercontent.com/iamprince3/PRINCE-GIGA-EV/main/Renders/01_Campus_Cutaway.jpg" width="78%" alt="Actual Blender render of the conceptual EV gigafactory"></a>
+
+Native Blender industrial concept: EV assembly, battery packs, robotics, factory logistics and utilities.
+
+[Actual Blender walkthrough](https://github.com/iamprince3/PRINCE-GIGA-EV/releases/tag/actual-walkthrough-2026-12-26)
 
 ## The Grand Hall
 
@@ -63,8 +103,6 @@ The work above is academic simulation, prototyping or design, not a claim of phy
 - **Learning now** · TIA Portal, PLC diagnostics, SCADA communications and energy-aware control.
 
 ## Contribution Activity
-
-GitHub API snapshot, 25 December 2026: **32 public repositories**, including this profile and one public fork.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/iamprince3/iamprince3/output/github-contribution-grid-snake-dark.svg">
