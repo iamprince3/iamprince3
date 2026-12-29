@@ -1,0 +1,29 @@
+{
+  "source": "Authorized supplied portrait; only sampled pixels published",
+  "animation": "deterministic diagonal block assembly, progressive name reveal, typed specialty line, hold and dissolve",
+  "cadence_ms": 50,
+  "assets": {
+    "hero-dark.gif": {
+      "bytes": 373081,
+      "sha256": "a0558ace37881bdf2e1c0c451bec3bb5893ef12b31330d2d08e9d5050616d74d",
+      "frames": 84,
+      "unique_frames": 83,
+      "duration_ms": 5940
+    },
+    "hero-dark-static.png": {
+      "bytes": 38157,
+      "sha256": "97843f7794ce6de45df75fc89d8d02e91e8f30a9241e0d8b2515b365744103d9"
+    },
+    "hero-light.gif": {
+      "bytes": 396448,
+      "sha256": "d3186f0eb7b18512c9133611f38b7eaacdafbbd934df6563a36cbebfc8506e4a",
+      "frames": 86,
+      "unique_frames": 85,
+      "duration_ms": 5940
+    },
+    "hero-light-static.png": {
+      "bytes": 36479,
+      "sha256": "7c006b8ff0c06cf01522f06e2260f6f854ebebc9f5c2d0d3dbe184f8e1a47807"
+    }
+  }
+}

@@ -1,9 +1,9 @@
 <p align="center">
   <picture>
-    <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: light)" srcset="assets/green-gold/hero-light-static.svg">
-    <source media="(prefers-reduced-motion: reduce)" srcset="assets/green-gold/hero-dark-static.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/green-gold/hero-light.gif">
-    <img src="assets/green-gold/hero-dark.gif" width="100%" alt="Prince Kumar, Electrical Engineering undergraduate, Sandip University, Class of 2028. Original pixel-matrix portrait and name.">
+    <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: light)" srcset="assets/pixel-motion/hero-light-static.png">
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/pixel-motion/hero-dark-static.png">
+    <source media="(prefers-color-scheme: light)" srcset="assets/pixel-motion/hero-light.gif">
+    <img src="assets/pixel-motion/hero-dark.gif" width="100%" alt="Prince Kumar, Electrical Engineering undergraduate, Sandip University, Class of 2028. Original pixel-matrix portrait and name.">
   </picture>
 </p>
 
