@@ -1,0 +1,137 @@
+{
+  "portrait_source": "authorized supplied photo (original not included)",
+  "portrait_crop": [
+    155,
+    150,
+    970,
+    965
+  ],
+  "portrait_style": "emerald-gold",
+  "portrait_shape": "square",
+  "files": {
+    "hero-dark.svg": {
+      "sha256": "3167b7427f07a64a2d91a4dbf234a38104605556688f82e3cab0f9a180aeda28",
+      "bytes": 322790
+    },
+    "hero-dark-static.svg": {
+      "sha256": "55e8b2fc5d1f53e96336c9ea04f54a9cd0f7f145efa58c51e7d1cc655339efc9",
+      "bytes": 137703
+    },
+    "focus-dark.svg": {
+      "sha256": "6cb03af7f71e5a08d240698d64589d58aa108fa347ea4d3ffac2ea143a7321c3",
+      "bytes": 2818
+    },
+    "signal-dark.svg": {
+      "sha256": "56f76cd7a645b72455ca6a1c6500ca857f72ce8c6543f8c9f6a24ced4f8e1790",
+      "bytes": 7090
+    },
+    "chapter-projects-dark.svg": {
+      "sha256": "82cb99b352717e7c9f35e038db20b1f8dc5696413d904b0e1555dae2fac9c7ae",
+      "bytes": 10457
+    },
+    "chapter-projects-dark-static.svg": {
+      "sha256": "3615926640c6300cf22da94c91289899f8483bbc0ac0b2b18263126248f32399",
+      "bytes": 4528
+    },
+    "chapter-lab-dark.svg": {
+      "sha256": "e8b8e8424937491f73f20a5edb5f54f77c10249499893465b593abb38c39f4a8",
+      "bytes": 10455
+    },
+    "chapter-lab-dark-static.svg": {
+      "sha256": "47f62ec7c0ee04f2b03cc8f6ec4fc8852ad35d8c50244082fdc817d3c4ddbbfe",
+      "bytes": 4526
+    },
+    "chapter-archive-dark.svg": {
+      "sha256": "0de7f0daa6f589225007e3555be9762b6b426a474df20d3d6b019d3eb784693f",
+      "bytes": 10465
+    },
+    "chapter-archive-dark-static.svg": {
+      "sha256": "390254f4d6e976474535d0fe969c407d3803555c13bf4f9c6892899a11246165",
+      "bytes": 4536
+    },
+    "chapter-journey-dark.svg": {
+      "sha256": "d0991502786eeba4b7304d87b2920e50430e14b0d095935df97202999f2ff6bd",
+      "bytes": 10445
+    },
+    "chapter-journey-dark-static.svg": {
+      "sha256": "fc91530160651af77a3fa1c7c858edeccc0e56ac88e25f068db22499ef4d9426",
+      "bytes": 4516
+    },
+    "chapter-activity-dark.svg": {
+      "sha256": "03096d0437dd30c54037403fb711fae93c6fbd581a1a52a84da3c9b2488d873a",
+      "bytes": 10467
+    },
+    "chapter-activity-dark-static.svg": {
+      "sha256": "e93586fbd8c95fe35331e557420af158dc4dcfde20419253e318a35946db2a08",
+      "bytes": 4538
+    },
+    "hero-dark.gif": {
+      "sha256": "b82896ce4a4a9420d1eca7d58c09a002a94f1bb9638a260a9f54f8a672f6df50",
+      "bytes": 624400,
+      "sampled_svg_frames": 19,
+      "encoded_frames": 16
+    },
+    "hero-light.svg": {
+      "sha256": "82b7f21128a9dc5e50b84fb253320e409450232dab66317528be867733e999dc",
+      "bytes": 322790
+    },
+    "hero-light-static.svg": {
+      "sha256": "0dbbe0a290a1ea65d4b9e3a76be2afbb99cd00cfd60b12a82d9cbedbacf7aedd",
+      "bytes": 137703
+    },
+    "focus-light.svg": {
+      "sha256": "beffb5e9d2a6381c830389ab11e6bad7d154c9f81870f2b4ab04e5b1dc9dd185",
+      "bytes": 2818
+    },
+    "signal-light.svg": {
+      "sha256": "6d302952fdda8a3309f5931875ffbf25280c3961d91ce58547877c3412b3aee9",
+      "bytes": 7090
+    },
+    "chapter-projects-light.svg": {
+      "sha256": "1708d75a6beb54acf605b904a44dccf5a804ae832bd263eba6968046a565ed75",
+      "bytes": 10457
+    },
+    "chapter-projects-light-static.svg": {
+      "sha256": "281928dc7240fedcfc05982915f1335d9b45bf4b7fc6212beb16592416023ecc",
+      "bytes": 4528
+    },
+    "chapter-lab-light.svg": {
+      "sha256": "f368e9e05ea4e376f7c3462f8735033d1faed77a0148af010a062ce74c901487",
+      "bytes": 10455
+    },
+    "chapter-lab-light-static.svg": {
+      "sha256": "d51a15518184d50005a9518b0524b3977ed0fc2dafa37354d7bd2a5fe1ff4deb",
+      "bytes": 4526
+    },
+    "chapter-archive-light.svg": {
+      "sha256": "4baf9d1e317c78c1e8d007de02819de6b7b9cc0a4b552f4880dd69d0026ee200",
+      "bytes": 10465
+    },
+    "chapter-archive-light-static.svg": {
+      "sha256": "392241371a69cd4fcb9ae2d9d50227711b83efae6bf82ddef28893359ffdf2de",
+      "bytes": 4536
+    },
+    "chapter-journey-light.svg": {
+      "sha256": "10681aee98aca644be325bd60bd118b8faa0c512ab0941c011cd972ed1f02ee2",
+      "bytes": 10445
+    },
+    "chapter-journey-light-static.svg": {
+      "sha256": "0fea5d629b98c949c95e4fd920c2e0c351e9d476fecb5ed886e4ed86f9815d82",
+      "bytes": 4516
+    },
+    "chapter-activity-light.svg": {
+      "sha256": "2e5e6509c83ce0f9579034aadf5b0ab76869967dbfed996938a63df27aab7a76",
+      "bytes": 10467
+    },
+    "chapter-activity-light-static.svg": {
+      "sha256": "e222f4de4e4d103d4e6d8838d1811a6fdf6a7070d044f44eeaba0c5a641bbd77",
+      "bytes": 4538
+    },
+    "hero-light.gif": {
+      "sha256": "e0d86b5391baa3f7a367eb8092d36d716e773776571c0f991c324d72f950c27f",
+      "bytes": 625995,
+      "sampled_svg_frames": 19,
+      "encoded_frames": 16
+    }
+  }
+}

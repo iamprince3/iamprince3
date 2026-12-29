@@ -1,7 +1,9 @@
 <p align="center">
   <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="assets/universe/hero.webp">
-    <img src="assets/universe/hero.gif" width="100%" alt="Prince Kumar | Engineering Universe. Existing portrait and electric-mobility visual study.">
+    <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: light)" srcset="assets/green-gold/hero-light-static.svg">
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/green-gold/hero-dark-static.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/green-gold/hero-light.gif">
+    <img src="assets/green-gold/hero-dark.gif" width="100%" alt="Prince Kumar, Electrical Engineering undergraduate, Sandip University, Class of 2028. Original pixel-matrix portrait and name.">
   </picture>
 </p>
 
@@ -17,9 +19,37 @@ I develop engineering simulations and software prototypes, using documented assu
 
 **Powering ideas. Building the future.** My aim is to connect engineering fundamentals with practical, testable software models.
 
+<p align="center"><picture><source media="(prefers-color-scheme: light)" srcset="assets/green-gold/focus-light.svg"><img src="assets/green-gold/focus-dark.svg" width="100%" alt="Four electrical engineering focus areas: automation, energy, electric mobility and computation."></picture></p>
+
+<p align="center"><a href="#featured-engineering-systems">Flagship systems</a> · <a href="#engineering-lab">Engineering Lab</a> · <a href="#professional-archive">Professional Archive</a> · <a href="#my-journey">My Journey</a></p>
+
+<p align="center"><picture><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: light)" srcset="assets/green-gold/chapter-projects-light-static.svg"><source media="(prefers-reduced-motion: reduce)" srcset="assets/green-gold/chapter-projects-dark-static.svg"><source media="(prefers-color-scheme: light)" srcset="assets/green-gold/chapter-projects-light.svg"><img src="assets/green-gold/chapter-projects-dark.svg" width="100%" alt="Featured Engineering Systems — chapter marker"></picture></p>
+
 ## Featured Engineering Systems
 
 Start with these six documented public projects. The work is academic and software-based; it is not a claim of deployed industrial machinery, real grid control or physical commissioning.
+
+### Project evidence cards
+
+Select an actual software capture or native render to open its project. The images are existing public project evidence, not concept mock-ups or physical deployment claims.
+
+<table>
+<tr>
+<td width="50%"><a href="https://github.com/iamprince3/SYNCHRONEX"><img src="https://raw.githubusercontent.com/iamprince3/SYNCHRONEX/main/Screenshots/Native_HMI/01_VISU_Main_Live.jpg" width="100%" alt="SYNCHRONEX: Native PLC load allocation"><br><strong>SYNCHRONEX</strong></a><br>Native PLC load allocation</td>
+<td width="50%"><a href="https://github.com/iamprince3/Advanced-Native-PLC-Control-Concepts"><img src="https://raw.githubusercontent.com/iamprince3/Advanced-Native-PLC-Control-Concepts/main/CDU_Thermal_Control/Screenshots/03_HMI_Main_Online.png" width="100%" alt="Advanced Native PLC Control Concepts: Three isolated automation systems"><br><strong>Advanced Native PLC Control Concepts</strong></a><br>Three isolated automation systems</td>
+</tr>
+<tr>
+<td width="50%"><a href="https://github.com/iamprince3/EON"><img src="assets/universe/eon-card.webp" width="100%" alt="EON: Academic power-system workstation"><br><strong>EON</strong></a><br>Academic power-system workstation</td>
+<td width="50%"><a href="https://github.com/iamprince3/AQUORA"><img src="assets/universe/aquora-card.webp" width="100%" alt="AQUORA: Virtual process-control workstation"><br><strong>AQUORA</strong></a><br>Virtual process-control workstation</td>
+</tr>
+<tr>
+<td width="50%"><a href="https://github.com/iamprince3/Multi-Drive-Conveyor-Synchronization"><img src="assets/universe/conveyor-card.webp" width="100%" alt="Multi-Drive Conveyor: Native HMI, simulated jam diagnosis"><br><strong>Multi-Drive Conveyor</strong></a><br>Native HMI, simulated jam diagnosis</td>
+<td width="50%"><a href="https://github.com/iamprince3/PRINCE-GIGA-EV"><img src="https://raw.githubusercontent.com/iamprince3/PRINCE-GIGA-EV/main/Renders/01_Campus_Cutaway.jpg" width="100%" alt="PRINCE GIGA EV: Native Blender concept"><br><strong>PRINCE GIGA EV</strong></a><br>Native Blender concept</td>
+</tr>
+</table>
+
+<details>
+<summary><strong>Detailed system validation — six flagship projects</strong></summary>
 
 | System | Engineering focus | Evidence to inspect |
 | :--- | :--- | :--- |
@@ -29,6 +59,8 @@ Start with these six documented public projects. The work is academic and softwa
 | **[AQUORA](https://github.com/iamprince3/AQUORA)** | Three-tank process control and virtual HMI | Native CODESYS and an independent Python model; historian, alarms and [engineering documentation](https://github.com/iamprince3/AQUORA/tree/main/documentation) |
 | **[Multi-Drive Conveyor Synchronization](https://github.com/iamprince3/Multi-Drive-Conveyor-Synchronization)** | Coordinated drive control and simulated jam diagnosis | Native HMI shows nominal 0.60 / 0.75 / 0.90 m/s and C2 jam state with all three simulated speeds at zero; [engineering report](https://github.com/iamprince3/Multi-Drive-Conveyor-Synchronization/blob/main/docs/Conveyor_Engineering_Report.pdf) |
 | **[PRINCE GIGA EV](https://github.com/iamprince3/PRINCE-GIGA-EV)** | EV assembly, battery pack geometry and manufacturing-campus visualization | Original editable Blender concept, actual renders and [actual native Blender walkthrough](https://github.com/iamprince3/PRINCE-GIGA-EV/releases/tag/actual-walkthrough-2026-12-26); no production or hardware validation |
+
+</details>
 
 <details>
 <summary><strong>Actual project exhibits — native captures and renders</strong></summary>
@@ -52,6 +84,8 @@ Virtual robotic motion and kinematic simulation with documented CODESYS and Blen
 Native Blender industrial concept: EV assembly, battery packs, robotics, logistics and utilities.
 
 </details>
+
+<p align="center"><picture><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: light)" srcset="assets/green-gold/chapter-lab-light-static.svg"><source media="(prefers-reduced-motion: reduce)" srcset="assets/green-gold/chapter-lab-dark-static.svg"><source media="(prefers-color-scheme: light)" srcset="assets/green-gold/chapter-lab-light.svg"><img src="assets/green-gold/chapter-lab-dark.svg" width="100%" alt="Engineering Lab — chapter marker"></picture></p>
 
 ## Engineering Lab
 
@@ -95,6 +129,8 @@ I distinguish model assumptions, offline calculations, virtual PLC acceptance an
 
 </details>
 
+<p align="center"><picture><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: light)" srcset="assets/green-gold/chapter-archive-light-static.svg"><source media="(prefers-reduced-motion: reduce)" srcset="assets/green-gold/chapter-archive-dark-static.svg"><source media="(prefers-color-scheme: light)" srcset="assets/green-gold/chapter-archive-light.svg"><img src="assets/green-gold/chapter-archive-dark.svg" width="100%" alt="Professional Archive — chapter marker"></picture></p>
+
 ## Professional Archive
 
 - **Siemens PLC and TIA Portal Essentials** — Packt via Coursera, December 2026.
@@ -102,6 +138,8 @@ I distinguish model assumptions, offline calculations, virtual PLC acceptance an
 - **MATLAB/Simulink for Electrical Engineering** — Udemy, as documented on my résumé.
 
 For credentials, additional evidence and current professional details, visit the [Engineering Universe](https://iamprnc3.pages.dev/) or [LinkedIn](https://www.linkedin.com/in/prince-kumar782/).
+
+<p align="center"><picture><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: light)" srcset="assets/green-gold/chapter-journey-light-static.svg"><source media="(prefers-reduced-motion: reduce)" srcset="assets/green-gold/chapter-journey-dark-static.svg"><source media="(prefers-color-scheme: light)" srcset="assets/green-gold/chapter-journey-light.svg"><img src="assets/green-gold/chapter-journey-dark.svg" width="100%" alt="My Journey — chapter marker"></picture></p>
 
 ## My Journey
 
@@ -112,6 +150,10 @@ For credentials, additional evidence and current professional details, visit the
 - **Learning now:** TIA Portal, PLC diagnostics, SCADA communications and energy-aware control.
 
 I am open to engineering internships, applied research and learning opportunities in industrial automation, power/energy systems and EV technology.
+
+<p align="center"><picture><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: light)" srcset="assets/green-gold/chapter-activity-light-static.svg"><source media="(prefers-reduced-motion: reduce)" srcset="assets/green-gold/chapter-activity-dark-static.svg"><source media="(prefers-color-scheme: light)" srcset="assets/green-gold/chapter-activity-light.svg"><img src="assets/green-gold/chapter-activity-dark.svg" width="100%" alt="Contribution Activity — chapter marker"></picture></p>
+
+<p align="center"><picture><source media="(prefers-color-scheme: light)" srcset="assets/green-gold/signal-light.svg"><img src="assets/green-gold/signal-dark.svg" width="100%" alt="Decorative circuit motif, not contribution data."></picture></p>
 
 ## Contribution Activity
 
@@ -141,6 +183,15 @@ Each tile represents one actual calendar day in the snapshot. Column height is p
 <details>
 <summary><strong>Engineering Universe — optional cinematic visual archive</strong></summary>
 
+The earlier cinematic portrait-and-electric-mobility design is retained below as a historical visual study. It is separate from the new pixel portrait.
+
+<p align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/universe/hero.webp">
+    <img src="assets/universe/hero.gif" width="100%" alt="Prince Kumar | Engineering Universe. Existing portrait and electric-mobility visual study.">
+  </picture>
+</p>
+
 <picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/universe/grand-hall.webp"><img src="assets/universe/grand-hall.gif" width="100%" alt="Existing conceptual animation of four doors: Engineering Lab, Innovation Vault, Professional Archive and My Journey"></picture>
 
 [Engineering Lab](#engineering-lab) · [Innovation Vault](#innovation-vault) · [Professional Archive](#professional-archive) · [My Journey](#my-journey)
@@ -154,3 +205,9 @@ These are visual studies, not live engineering readings.
 **Ideas deserve to become reality.**
 
 </details>
+
+## Contact
+
+<p align="center"><a href="https://iamprnc3.pages.dev/">Engineering Universe</a> · <a href="https://www.linkedin.com/in/prince-kumar782/">LinkedIn</a> · <a href="https://github.com/iamprince3?tab=repositories">Public repositories</a></p>
+
+<sub>Original hand-coded profile graphics · Portrait source: existing authorized photograph · Project evidence from the public repositories linked above. Decorative pixel patterns do not represent GitHub contribution counts.</sub>
